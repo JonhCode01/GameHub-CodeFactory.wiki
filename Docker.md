@@ -1,0 +1,3 @@
+O ambiente usa dois containers: a aplicação GameHub e o MySQL. O Docker Compose cria a rede, o banco, executa o script init.sql e mantém os dados em um volume.
+
+Por que usar containers? Qualquer pessoa sobe o ambiente completo com um único comando, sem instalar Node.js e MySQL na máquina. Isso resolve a demora para configurar o ambiente de novos colaboradores e garante o mesmo ambiente para toda a equipe.
