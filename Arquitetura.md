@@ -1,0 +1,5 @@
+- Front-end: HTML, CSS e JavaScript (pasta public)
+- Backend: Node.js com Express (pasta backend)
+- Banco de dados: MySQL, com script de criação em database/init.sql
+- API externa: TheGamesDB, para pesquisar informações de jogos
+- Containers: aplicação e MySQL orquestrados com Docker Compose
