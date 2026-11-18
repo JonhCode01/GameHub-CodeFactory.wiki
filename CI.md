@@ -1,0 +1,1 @@
+O workflow do GitHub Actions é executado a cada push e Pull Request. Ele instala as dependências, valida o Docker Compose e confirma que o projeto continua construindo corretamente, dando feedback rápido à equipe.
