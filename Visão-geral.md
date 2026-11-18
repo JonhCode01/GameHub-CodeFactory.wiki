@@ -1,0 +1,3 @@
+A CodeFactory Solutions é uma software house que cresceu de 2 para 8 profissionais sem padronizar seus processos. Isso causou atrasos, erros após atualizações, dificuldade de integração entre desenvolvedores e demora para configurar ambientes.
+
+O GameHub é a aplicação usada para demonstrar como a Cultura DevOps resolve esses problemas: versionamento com Git e GitHub, containers com Docker e automação com CI.
